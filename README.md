@@ -15,15 +15,15 @@ Nu adăugați fișiere mari, parole sau chei; `.gitignore` rămâne în depozit.
 
 ## Despre mine
 
-<Trei-patru propoziții: Ma numesc Chiuzbaian David, sunt la facultatea de matematica-informatica,am o experienta redusa cu programarea,la fel si cu lucrul in echipa.
+ Ma numesc Chiuzbaian David, sunt la facultatea de matematica-informatica,am o experienta redusa cu programarea,la fel si cu lucrul in echipa.
 
 ## Proiectul echipei
 
-<Trei Tema proiectului este  Numere prime.>
+ Tema proiectului este  Numere prime,am ales tema aceasta deoarece este ceva ce mi-a captivat interesul,rolul meu este de responsabil date si note book.
 
 ## Instrumente
 
-<O listă Markdown (linii care încep cu „- ”) cu cel puțin trei instrumente pe care le-ați instalat sau activat la laborator, fiecare cu o jumătate de rând despre la ce îl veți folosi.>
+ listă Markdown (linii care încep cu „- ”) cu cel puțin trei instrumente pe care le-ați instalat sau activat la laborator, fiecare cu o jumătate de rând despre la ce îl veți folosi.>
 
 - <instrument 1>
 - <instrument 2>
