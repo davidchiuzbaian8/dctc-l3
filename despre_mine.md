@@ -1,0 +1,1 @@
+Ma numesc Chiuzbaian David si sunt la facultatea de matematica-informatica.Am ajuns la aceasta specializare deoarece doresc sa studiez matematica in profunzime.In acest an universitar mi-as dori sa aprofundez cunostintele in matematica si informatica cat mai mult posibil.
