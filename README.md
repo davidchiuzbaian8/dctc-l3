@@ -32,4 +32,4 @@ Nu adăugați fișiere mari, parole sau chei; `.gitignore` rămâne în depozit.
 
 ## Declarație privind utilizarea instrumentelor AI
 
-<„Am folosit <instrument> pentru <scop>; am verificat rezultatul prin <metodă>.” sau „Nu am folosit instrumente AI.”>
+Nu am folosit instrumente AI.
