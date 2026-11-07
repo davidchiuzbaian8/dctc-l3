@@ -23,11 +23,12 @@ Nu adăugați fișiere mari, parole sau chei; `.gitignore` rămâne în depozit.
 
 ## Instrumente
 
- listă Markdown (linii care încep cu „- ”) cu cel puțin trei instrumente pe care le-ați instalat sau activat la laborator, fiecare cu o jumătate de rând despre la ce îl veți folosi.>
 
-- <instrument 1>
-- <instrument 2>
-- <instrument 3>
+
+
+- teams 
+- github
+- github desktop
 
 ## Declarație privind utilizarea instrumentelor AI
 
