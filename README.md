@@ -6,7 +6,7 @@ Sarcina individuală L3 de la disciplina *Dezvoltare colaborativă și tehnologi
 
 1. Depozitul acesta este al dumneavoastră, creat din șablonul cursului, **privat**. Adăugați titularul drept colaborator: *Settings > Collaborators > Add people*, utilizatorul `cosminsabo`. Fără acces, depozitul nu poate fi notat.
 2. Clonați depozitul în VS Code (*Source Control > Clone Repository*, sau comanda *Git: Clone*).
-3. Completați secțiunile de mai jos (înlocuiți textul dintre `<...>`), în cel puțin **trei commit-uri** separate, cu mesaje clare (imperativ, în engleză, sub 50 de caractere; de exemplu `Add about-me section`).
+3. Completați secțiunile de mai jos (înlocuiți textul dintre ``), în cel puțin **trei commit-uri** separate, cu mesaje clare (imperativ, în engleză, sub 50 de caractere; de exemplu `Add about-me section`).
 4. Creați fișierul `despre-mine.md` (cel puțin 50 de cuvinte: cine sunteți, ce v-a adus la această specializare, ce ați vrea să știți să faceți peste un an).
 5. `push` și verificați bifa verde din *Actions*. Dacă e roșie, deschideți rularea și citiți în rezumat ce lipsește.
 6. Predați pe Campus Virtual, în activitatea *L3: depozitul personal*, link-ul acestui depozit.
@@ -15,11 +15,11 @@ Nu adăugați fișiere mari, parole sau chei; `.gitignore` rămâne în depozit.
 
 ## Despre mine
 
-<Trei-patru propoziții: numele, programul (Matematică informatică sau Informatică), ce experiență aveți cu programarea și cu lucrul în echipă.>
+<Trei-patru propoziții: Ma numesc Chiuzbaian David, sunt la facultatea de matematica-informatica,am o experienta redusa cu programarea,la fel si cu lucrul in echipa.
 
 ## Proiectul echipei
 
-<Trei propoziții despre proiectul echipei: tema, întrebarea studiului, rolul dumneavoastră inițial.>
+<Trei Tema proiectului este  Numere prime.>
 
 ## Instrumente
 
